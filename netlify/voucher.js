@@ -76,7 +76,7 @@ ${p.pedidos.length ? `<tr><td style="padding:8px 28px"><p style="font-size:15px;
 <tr><td style="padding:12px 28px 24px">
   <div style="font-size:13px;font-weight:700;color:${tinta};margin-bottom:6px">Condições do voucher</div>
   <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.5;color:${cinza}">${CONDICOES.map(c => `<li>${escapar(c)}</li>`).join('')}</ul>
-  <p style="font-size:13px;line-height:1.5;color:${cinza};margin:10px 0 0">Termos completos em <a href="https://clara.numerocinco.pt/termos/#voucher" style="color:${tinta}">clara.numerocinco.pt/termos</a>.</p>
+  <p style="font-size:13px;line-height:1.5;color:${cinza};margin:10px 0 0">Termos completos em <a href="https://inquerito.clara.numerocinco.pt/termos.html#voucher" style="color:${tinta}">inquerito.clara.numerocinco.pt/termos.html</a>.</p>
 </td></tr>
 ${passa ? `<tr><td style="padding:0 28px 20px"><div style="font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:${dourado}">Passa a Clara</div><p style="font-size:15px;line-height:1.5;margin:6px 0 8px">Por cada colega que fizer uma pré-reserva paga pela tua ligação, ganhas 1 mês gratuito de Clara Elite, até 6 meses.</p><p style="font-size:14px;line-height:1.5;margin:0;word-break:break-all"><a href="${escapar(ligacao)}" style="color:${tinta}">${escapar(ligacao)}</a><br><span style="color:${cinza}">O teu código: <b style="font-family:'Courier New',monospace;letter-spacing:.12em;color:${tinta}">${escapar(passa)}</b></span></p></td></tr>` : ''}
 <tr><td style="padding:0 28px 28px"><p style="font-size:15px;line-height:1.5;margin:0">Qualquer dúvida, responde a este email.<br>Pedro Ferreira<br><span style="color:${cinza}">N5 Clara</span></p></td></tr>

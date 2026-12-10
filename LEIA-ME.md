@@ -37,4 +37,4 @@ O envio e o email só funcionam depois de publicado na Netlify (ou com `netlify 
 ## Notas
 
 - Só o primeiro nome e as respostas ficam no navegador (30 dias), para o ecrã de obrigado. Email e telemóvel não.
-- O texto legal (`privacidade.html`, `termos.html`, `cookies.js`) vem do repositório da pré-reserva e do site principal; o email do voucher faz referência a `clara.numerocinco.pt/termos`.
+- O texto legal (`privacidade.html`, `termos.html`, `cookies.js`) vem do repositório da pré-reserva e do site principal; o email do voucher liga aos termos deste site (`inquerito.clara.numerocinco.pt/termos.html#voucher`).
